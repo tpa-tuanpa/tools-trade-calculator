@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Trading Lot Size Calculator",
+    "version": "1.0",
+    "description": "Tính khối lượng vào lệnh dựa trên rủi ro.",
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "permissions": [
+        "storage"
+    ]
+}
